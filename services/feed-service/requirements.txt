@@ -1,0 +1,5 @@
+redis
+fastapi[all]
+uvicorn[standard]
+websockets
+confluent-kafka

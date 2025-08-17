@@ -1,0 +1,6 @@
+fastapi[all]
+uvicorn[standard]
+passlib[bcrypt]
+sqlalchemy
+psycopg2-binary
+confluent-kafka

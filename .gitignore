@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Secrets files
+secrets*
+*.env
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Python virtual environments
+venv/
+**/venv/
